@@ -1,0 +1,2 @@
+# trinity
+Trinity Graph MCP
