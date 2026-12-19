@@ -1,5 +1,18 @@
 # 🔱 Trinity MCP Servers
 
+[![license](https://img.shields.io/github/license/SAYANKO/trinity?color=green)](https://github.com/SAYANKO/trinity/blob/main/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/SAYANKO/trinity?style=flat&logo=github)](https://github.com/SAYANKO/trinity/stargazers)
+
+[![trinity-microsoft](https://img.shields.io/npm/v/trinity-microsoft?logo=npm&color=cb3837&label=trinity-microsoft)](https://www.npmjs.com/package/trinity-microsoft)
+[![downloads/month](https://img.shields.io/npm/dm/trinity-microsoft?label=downloads%2Fmonth&color=blue)](https://www.npmjs.com/package/trinity-microsoft)
+
+[![trinity-defender](https://img.shields.io/npm/v/trinity-defender?logo=npm&color=cb3837&label=trinity-defender)](https://www.npmjs.com/package/trinity-defender)
+[![downloads/month](https://img.shields.io/npm/dm/trinity-defender?label=downloads%2Fmonth&color=blue)](https://www.npmjs.com/package/trinity-defender)
+
+[![trinity-exchangeonline](https://img.shields.io/npm/v/trinity-exchangeonline?logo=npm&color=cb3837&label=trinity-exchangeonline)](https://www.npmjs.com/package/trinity-exchangeonline)
+[![downloads/month](https://img.shields.io/npm/dm/trinity-exchangeonline?label=downloads%2Fmonth&color=blue)](https://www.npmjs.com/package/trinity-exchangeonline)
+
+
 Talk to your Microsoft 365 and Azure tenant in plain language from any MCP client (VS Code, Claude Desktop, ...). 🗣️➡️☁️
 
 | 📦 Package | 🎯 What it does | 🔑 Main API |
