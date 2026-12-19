@@ -1,0 +1,53 @@
+{
+  "mcpServers": {
+    "Trinity-Microsoft": {
+      "tools": [
+        "*"
+      ],
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "trinity-microsoft@latest"
+      ],
+      "env": {
+        "TENANT_ID": "TenantIDNumber",
+        "CLIENT_ID": "ClientIDNumber",
+        "CLIENT_SECRET": "Secret"
+      }
+    },
+    "Trinity-Defender": {
+      "tools": [
+        "*"
+      ],
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "trinity-defender@latest"
+      ],
+      "env": {
+        "TENANT_ID": "TenantIDNumber",
+        "CLIENT_ID": "ClientIDNumber",
+        "CLIENT_SECRET": "Secret"
+      }
+    },
+    "Trinity-ExchangeOnline": {
+      "tools": [
+        "*"
+      ],
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "trinity-exchangeonline@latest"
+      ],
+      "env": {
+       "TENANT_ID": "TenantIDNumber",
+       "CLIENT_ID": "ClientIDNumber",
+       "CERTIFICATE_PATH": "/full/path/to/trinity-exo.pem",
+       "EXO_ORGANIZATION": "sandboxremotetenant.onmicrosoft.com"
+      }
+    }
+  }
+}

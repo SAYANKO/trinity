@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build output (recreated by npm run build)
+build/
+
+# Logs (the audit log contains queries and parameters)
+*.log
+mcp-server.log
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.cer
+*.crt
+*.pfx
+*.p12
+
+# Local MCP client configs that may hold real tenant IDs, secrets or paths
+# Added for Quick Deployment .vscode/mcp.json
+claude_desktop_config.json
+
+# Packaged tarballs from npm pack
+*.tgz
+
+# OS and editor files
+.DS_Store
+Thumbs.db

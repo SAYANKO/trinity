@@ -1,0 +1,55 @@
+{
+  "name": "trinity-microsoft",
+  "version": "1.0.0",
+  "description": "Trinity is a Model Context Protocol (MCP) server for Microsoft Graph.",
+  "license": "MIT",
+  "author": "SAYANKO",
+  "homepage": "https://github.com/SAYANKO/trinity",
+  "bugs": "https://github.com/SAYANKO/trinity/issues",
+  "main": "build/main.js",
+  "type": "module",
+  "keywords": [
+    "mcp",
+    "graph",
+    "microsoft",
+    "graph",
+    "model",
+    "context",
+    "protocol"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SAYANKO/trinity.git",
+    "directory": "src/mcp"
+  },
+  "bin": {
+    "trinity": "build/main.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "build:unix": "tsc && chmod 755 build/main.js",
+    "demo:token": "node build/demo-token-auth.js",
+    "test:token": "node build/test-token-auth.js",
+    "test:simple": "node build/simple-token-test.js",
+    "test:live": "node build/live-test.js",
+    "start": "node build/main.js"
+  },
+  "files": [
+    "build"
+  ],
+  "dependencies": {
+    "@azure/identity": "^4.3.0",
+    "@microsoft/microsoft-graph-client": "^3.0.7",
+    "@modelcontextprotocol/sdk": "^1.7.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "isomorphic-fetch": "^3.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/isomorphic-fetch": "^0.0.39",
+    "@types/node": "^22.13.17",
+    "typescript": "^5.8.2"
+  },
+  "private": false
+}
