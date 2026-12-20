@@ -1,0 +1,53 @@
+{
+  "name": "trinity-exchangeonlineshell",
+  "version": "1.0.0",
+  "description": "Trinity-ExchangeOnlineShell is a Model Context Protocol (MCP) server that runs Exchange Online and Security & Compliance cmdlets through the locally installed ExchangeOnlineManagement PowerShell module.",
+  "license": "MIT",
+  "author": "SAYANKO",
+  "homepage": "https://github.com/SAYANKO/trinity",
+  "bugs": "https://github.com/SAYANKO/trinity/issues",
+  "main": "build/main.js",
+  "type": "module",
+  "keywords": [
+    "mcp",
+    "exchange",
+    "exchange-online",
+    "powershell",
+    "purview",
+    "sensitivity-labels",
+    "microsoft-365",
+    "model",
+    "context",
+    "protocol"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SAYANKO/trinity.git",
+    "directory": "src/mcp"
+  },
+  "bin": {
+    "trinity-exchangeonlineshell": "build/main.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "build:unix": "tsc && chmod 755 build/main.js",
+    "start": "node build/main.js",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "build",
+    "!build/*.log"
+  ],
+  "engines": {
+    "node": ">=20.11"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.7.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.17",
+    "typescript": "^5.8.2"
+  },
+  "private": false
+}
