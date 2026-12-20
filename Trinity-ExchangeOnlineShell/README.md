@@ -74,6 +74,7 @@ npm run build
       "command": "node",
       "args": ["/full/path/Trinity-ExchangeOnlineShell/build/main.js"],
       "env": {
+        "TENANT_ID": "<tenant-id>",
         "CLIENT_ID": "<app-client-id>",
         "EXO_ORGANIZATION": "contoso.onmicrosoft.com",
         "CERTIFICATE_PATH": "/Users/<you>/certs/trinity-exo.pem",
