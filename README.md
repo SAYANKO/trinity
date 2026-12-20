@@ -101,6 +101,7 @@ Command Palette ➡️ **MCP: Open User Configuration**, then paste:
       "command": "npx",
       "args": ["-y", "trinity-exchangeonlineshell@latest"],
       "env": {
+        "TENANT_ID": "<tenant-id>",
         "CLIENT_ID": "<app-client-id>",
         "EXO_ORGANIZATION": "contoso.onmicrosoft.com",
         "CERTIFICATE_PATH": "/Users/<you>/certs/trinity-exo.pem",
