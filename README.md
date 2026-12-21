@@ -5,10 +5,12 @@
 [![GitHub stars](https://img.shields.io/github/stars/SAYANKO/trinity?style=flat&logo=github)](https://github.com/SAYANKO/trinity/stargazers)
 [![license](https://img.shields.io/github/license/SAYANKO/trinity?color=green)](https://github.com/SAYANKO/trinity/blob/main/LICENSE)
 
+<!-- <p align="center">
+  <img src="docs/trinity-how-it-works.svg" alt="How Trinity works: the AI calls a Trinity MCP server on your computer, which signs in with #Microsoft Entra ID and calls Microsoft Graph, Azure, Defender, Exchange Online and Security &amp; Compliance" width="900">
+</p> -->
 <p align="center">
-  <img src="docs/trinity-how-it-works.svg" alt="How Trinity works: the AI calls a Trinity MCP server on your computer, which signs in with Microsoft Entra ID and calls Microsoft Graph, Azure, Defender, Exchange Online and Security &amp; Compliance" width="900">
+  <img src="docs/trinity-how-it-works.png" alt="How Trinity works: the AI calls a Trinity MCP server on your computer, which signs in with Microsoft Entra ID and calls Microsoft Graph, Azure, Defender, Exchange Online and Security &amp; Compliance" width="900">
 </p>
-
 
 | 📦 Package | 🎯 What it does | 🔑 Main API | 📖 Details |
 |---|---|---|---|
