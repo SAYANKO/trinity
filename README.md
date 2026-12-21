@@ -5,6 +5,11 @@
 [![GitHub stars](https://img.shields.io/github/stars/SAYANKO/trinity?style=flat&logo=github)](https://github.com/SAYANKO/trinity/stargazers)
 [![license](https://img.shields.io/github/license/SAYANKO/trinity?color=green)](https://github.com/SAYANKO/trinity/blob/main/LICENSE)
 
+<p align="center">
+  <img src="docs/trinity-how-it-works.svg" alt="How Trinity works: the AI calls a Trinity MCP server on your computer, which signs in with Microsoft Entra ID and calls Microsoft Graph, Azure, Defender, Exchange Online and Security &amp; Compliance" width="900">
+</p>
+
+
 | 📦 Package | 🎯 What it does | 🔑 Main API | 📖 Details |
 |---|---|---|---|
 | 🟦 **trinity-microsoft** | Microsoft Graph and Azure management | `graph.microsoft.com`, Azure Resource Manager | [![npm](https://img.shields.io/npm/v/@sayanko/trinity-microsoft?logo=npm&color=cb3837)](https://www.npmjs.com/package/@sayanko/trinity-microsoft) |
@@ -101,7 +106,6 @@ Command Palette ➡️ **MCP: Open User Configuration**, then paste:
       "command": "npx",
       "args": ["-y", "@sayanko/trinity-exchangeonlineshell@latest"],
       "env": {
-        "TENANT_ID": "<tenant-id>",
         "CLIENT_ID": "<app-client-id>",
         "EXO_ORGANIZATION": "contoso.onmicrosoft.com",
         "CERTIFICATE_PATH": "/Users/<you>/certs/trinity-exo.pem",
