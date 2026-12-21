@@ -1,52 +1,55 @@
 {
-  "mcpServers": {
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "trinity-client-secret",
+      "description": "Client secret for the Trinity app registration",
+      "password": true
+    }
+  ],
+  "servers": {
     "Trinity-Microsoft": {
-      "tools": [
-        "*"
-      ],
       "type": "stdio",
       "command": "npx",
-      "args": [
-        "-y",
-        "trinity-microsoft@latest"
-      ],
+      "args": ["-y", "@sayanko/trinity-microsoft@latest"],
       "env": {
-        "TENANT_ID": "TenantIDNumber",
-        "CLIENT_ID": "ClientIDNumber",
-        "CLIENT_SECRET": "Secret"
+        "TENANT_ID": "<tenant-id>",
+        "CLIENT_ID": "<app-client-id>",
+        "CLIENT_SECRET": "${input:trinity-client-secret}"
       }
     },
     "Trinity-Defender": {
-      "tools": [
-        "*"
-      ],
       "type": "stdio",
       "command": "npx",
-      "args": [
-        "-y",
-        "trinity-defender@latest"
-      ],
+      "args": ["-y", "@sayanko/trinity-defender@latest"],
       "env": {
-        "TENANT_ID": "TenantIDNumber",
-        "CLIENT_ID": "ClientIDNumber",
-        "CLIENT_SECRET": "Secret"
+        "TENANT_ID": "<tenant-id>",
+        "CLIENT_ID": "<app-client-id>",
+        "CLIENT_SECRET": "${input:trinity-client-secret}"
       }
     },
     "Trinity-ExchangeOnline": {
-      "tools": [
-        "*"
-      ],
       "type": "stdio",
       "command": "npx",
-      "args": [
-        "-y",
-        "trinity-exchangeonline@latest"
-      ],
+      "args": ["-y", "@sayanko/trinity-exchangeonline@latest"],
       "env": {
-       "TENANT_ID": "TenantIDNumber",
-       "CLIENT_ID": "ClientIDNumber",
-       "CERTIFICATE_PATH": "/full/path/to/trinity-exo.pem",
-       "EXO_ORGANIZATION": "sandboxremotetenant.onmicrosoft.com"
+        "TENANT_ID": "<tenant-id>",
+        "CLIENT_ID": "<app-client-id>",
+        "CERTIFICATE_PATH": "/Users/<you>/certs/trinity-exo.pem",
+        "EXO_ORGANIZATION": "contoso.onmicrosoft.com",
+        "USE_CERTIFICATE": "true"
+      }
+    },
+    "Trinity-ExchangeOnlineShell": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@sayanko/trinity-exchangeonlineshell@latest"],
+      "env": {
+        "TENANT_ID": "<tenant-id>",
+        "CLIENT_ID": "<app-client-id>",
+        "EXO_ORGANIZATION": "contoso.onmicrosoft.com",
+        "CERTIFICATE_PATH": "/Users/<you>/certs/trinity-exo.pem",
+        "USE_CERTIFICATE": "true"
       }
     }
   }
