@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1100" width="1800" height="1100" font-family="'Comic Relief','Comic Sans MS','Segoe Print','Bradley Hand',cursive,sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>How does Trinity work?</title>
+<desc>An AI assistant calls the Trinity MCP servers on your computer, which sign in with Microsoft Entra ID and call Microsoft Graph, Azure, Defender, Exchange Online and Security and Compliance.</desc>
+<defs>
+<filter id="rough" x="-2%" y="-2%" width="104%" height="104%">
+<feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="7" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<marker id="arr" markerWidth="14" markerHeight="14" refX="10" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M2 2 L12 7 L2 12 z" fill="#111"/>
+</marker>
+</defs>
+<rect width="1800" height="1100" fill="#ffffff"/>
+<g filter="url(#rough)">
+<rect x="40" y="30" width="700" height="92" rx="8" fill="#cdeefe" stroke="#1a1a1a" stroke-width="3.5" opacity="1"/>
+<path d="M70 122 L70 150 L140 150 L140 122 Z" fill="#a9ddf5" stroke="#1a1a1a" stroke-width="3"/>
+<rect x="1100" y="40" width="660" height="300" rx="14" fill="#f6f7f9" stroke="#1a1a1a" stroke-width="3" opacity="1"/>
+<rect x="215" y="150" width="390" height="150" rx="70" fill="#fdf4e3" stroke="#d9bd8a" stroke-width="3" opacity="1"/>
+<circle cx="276" cy="215" r="24" fill="#b565e8" stroke="#1a1a1a" stroke-width="3"/>
+<circle cx="302" cy="197" r="21" fill="#b565e8" stroke="#1a1a1a" stroke-width="3"/>
+<circle cx="306" cy="236" r="21" fill="#b565e8" stroke="#1a1a1a" stroke-width="3"/>
+<circle cx="278" cy="250" r="17" fill="#b565e8" stroke="#1a1a1a" stroke-width="3"/>
+<rect x="30" y="400" width="940" height="520" rx="90" fill="#f6f0fc" stroke="#e1d4f2" stroke-width="2" opacity="1"/>
+<rect x="1010" y="400" width="760" height="520" rx="90" fill="#ecf9f2" stroke="#cdeadb" stroke-width="2" opacity="1"/>
+<rect x="60" y="560" width="270" height="210" rx="10" fill="#ffd96e" stroke="#1a1a1a" stroke-width="3.5" opacity="1"/>
+<rect x="60" y="560" width="270" height="34" rx="10" fill="#ffd96e" stroke="#1a1a1a" stroke-width="3.5"/>
+<circle cx="82" cy="577" r="6" fill="#1a1a1a"/><circle cx="102" cy="577" r="6" fill="#1a1a1a"/>
+<rect x="75" y="610" width="240" height="130" rx="26" fill="#fff3cf" stroke="#1a1a1a" stroke-width="3" opacity="1"/>
+<rect x="440" y="440" width="510" height="430" rx="30" fill="#ffffff" stroke="#7aa88f" stroke-width="2.5" opacity="0.9" stroke-dasharray="10 8"/>
+<rect x="465" y="522" width="460" height="70" rx="14" fill="#fbfbfb" stroke="#1a1a1a" stroke-width="3" opacity="1"/>
+<rect x="465" y="522" width="16" height="70" rx="8" fill="#2b7de9" stroke="#1a1a1a" stroke-width="2.5"/>
+<rect x="465" y="610" width="460" height="70" rx="14" fill="#fbfbfb" stroke="#1a1a1a" stroke-width="3" opacity="1"/>
+<rect x="465" y="610" width="16" height="70" rx="8" fill="#e5484d" stroke="#1a1a1a" stroke-width="2.5"/>
+<rect x="465" y="698" width="460" height="70" rx="14" fill="#fbfbfb" stroke="#1a1a1a" stroke-width="3" opacity="1"/>
+<rect x="465" y="698" width="16" height="70" rx="8" fill="#f5a524" stroke="#1a1a1a" stroke-width="2.5"/>
+<rect x="465" y="786" width="460" height="70" rx="14" fill="#fbfbfb" stroke="#1a1a1a" stroke-width="3" opacity="1"/>
+<rect x="465" y="786" width="16" height="70" rx="8" fill="#8e4ec6" stroke="#1a1a1a" stroke-width="2.5"/>
+<rect x="1090" y="522" width="600" height="70" rx="14" fill="#ffffff" stroke="#1a1a1a" stroke-width="3" opacity="1"/>
+<rect x="1090" y="522" width="16" height="70" rx="8" fill="#2b7de9" stroke="#1a1a1a" stroke-width="2.5"/>
+<rect x="1090" y="610" width="600" height="70" rx="14" fill="#ffffff" stroke="#1a1a1a" stroke-width="3" opacity="1"/>
+<rect x="1090" y="610" width="16" height="70" rx="8" fill="#e5484d" stroke="#1a1a1a" stroke-width="2.5"/>
+<rect x="1090" y="698" width="600" height="70" rx="14" fill="#ffffff" stroke="#1a1a1a" stroke-width="3" opacity="1"/>
+<rect x="1090" y="698" width="16" height="70" rx="8" fill="#f5a524" stroke="#1a1a1a" stroke-width="2.5"/>
+<rect x="1090" y="786" width="600" height="70" rx="14" fill="#ffffff" stroke="#1a1a1a" stroke-width="3" opacity="1"/>
+<rect x="1090" y="786" width="16" height="70" rx="8" fill="#8e4ec6" stroke="#1a1a1a" stroke-width="2.5"/>
+<rect x="1090" y="425" width="600" height="72" rx="14" fill="#e6f1ff" stroke="#1a1a1a" stroke-width="3" opacity="1"/>
+<rect x="330" y="955" width="360" height="66" rx="30" fill="#e2e2e2" stroke="#1a1a1a" stroke-width="3" opacity="1"/>
+<rect x="1090" y="955" width="600" height="66" rx="30" fill="#e2e2e2" stroke="#1a1a1a" stroke-width="3" opacity="1"/>
+</g>
+<g filter="url(#rough)">
+<path d="M90 555 C90 450, 250 400, 290 308" fill="none" stroke="#111" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M350 308 C330 400, 170 450, 150 555" fill="none" stroke="#111" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="14 9" marker-end="url(#arr)"/>
+<path d="M230 555 C240 470, 390 420, 410 308" fill="none" stroke="#111" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="14 9" marker-end="url(#arr)"/>
+<path d="M470 308 C450 420, 300 460, 290 555" fill="none" stroke="#111" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arr)"/>
+<line x1="336" y1="640" x2="432" y2="640" stroke="#111" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="14 9" marker-end="url(#arr)"/>
+<line x1="432" y1="700" x2="336" y2="700" stroke="#111" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="14 9" marker-end="url(#arr)"/>
+<line x1="932" y1="544" x2="1082" y2="544" stroke="#111" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="14 9" marker-end="url(#arr)"/>
+<line x1="1082" y1="574" x2="932" y2="574" stroke="#111" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="14 9" marker-end="url(#arr)"/>
+<line x1="932" y1="632" x2="1082" y2="632" stroke="#111" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="14 9" marker-end="url(#arr)"/>
+<line x1="1082" y1="662" x2="932" y2="662" stroke="#111" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="14 9" marker-end="url(#arr)"/>
+<line x1="932" y1="720" x2="1082" y2="720" stroke="#111" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="14 9" marker-end="url(#arr)"/>
+<line x1="1082" y1="750" x2="932" y2="750" stroke="#111" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="14 9" marker-end="url(#arr)"/>
+<line x1="932" y1="808" x2="1082" y2="808" stroke="#111" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="14 9" marker-end="url(#arr)"/>
+<line x1="1082" y1="838" x2="932" y2="838" stroke="#111" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="14 9" marker-end="url(#arr)"/>
+<path d="M952 478 C1010 470, 1040 462, 1082 461" fill="none" stroke="#111" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="14 9" marker-end="url(#arr)"/>
+<line x1="1390" y1="498" x2="1390" y2="518" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#arr)"/>
+</g>
+<text x="390" y="92" font-size="44" font-weight="bold" font-style="normal" fill="#1a1a1a" text-anchor="middle">How does Trinity work?</text>
+<text x="1205" y="100" font-size="21" font-weight="normal" font-style="normal" fill="#1a1a1a" text-anchor="start">You ask a question or give a task</text>
+<text x="1205" y="154" font-size="21" font-weight="normal" font-style="normal" fill="#1a1a1a" text-anchor="start">The AI picks a Trinity tool, reads the result</text>
+<text x="1205" y="208" font-size="21" font-weight="normal" font-style="normal" fill="#1a1a1a" text-anchor="start">Your app runs the Trinity server locally</text>
+<text x="1205" y="262" font-size="21" font-weight="normal" font-style="normal" fill="#1a1a1a" text-anchor="start">The server signs in (Entra ID), calls Microsoft</text>
+<text x="1205" y="316" font-size="21" font-weight="normal" font-style="normal" fill="#1a1a1a" text-anchor="start">The AI sends back the answer</text>
+<text x="470" y="218" font-size="30" font-weight="bold" font-style="normal" fill="#1a1a1a" text-anchor="middle">AI model (LLM)</text>
+<text x="470" y="252" font-size="21" font-weight="normal" font-style="normal" fill="#555" text-anchor="middle">Claude, Copilot, ...</text>
+<text x="195" y="652" font-size="21" font-weight="normal" font-style="normal" fill="#1a1a1a" text-anchor="middle">Create a shared</text>
+<text x="195" y="683" font-size="21" font-weight="normal" font-style="normal" fill="#1a1a1a" text-anchor="middle">mailbox called</text>
+<text x="195" y="714" font-size="21" font-weight="normal" font-style="normal" fill="#1a1a1a" text-anchor="middle">Support</text>
+<text x="195" y="810" font-size="28" font-weight="bold" font-style="normal" fill="#1a1a1a" text-anchor="middle">MCP client</text>
+<text x="195" y="840" font-size="19" font-weight="normal" font-style="normal" fill="#555" text-anchor="middle">VS Code / Claude Desktop</text>
+<text x="695" y="482" font-size="26" font-weight="bold" font-style="normal" fill="#1a1a1a" text-anchor="middle">Trinity MCP servers</text>
+<text x="695" y="506" font-size="17" font-weight="normal" font-style="normal" fill="#555" text-anchor="middle">run on your computer (npx)</text>
+<text x="498" y="553" font-size="22" font-weight="bold" font-style="normal" fill="#1a1a1a" text-anchor="start">trinity-microsoft</text>
+<text x="498" y="579" font-size="17" font-weight="normal" font-style="normal" fill="#555" text-anchor="start">Graph + Azure</text>
+<text x="498" y="641" font-size="22" font-weight="bold" font-style="normal" fill="#1a1a1a" text-anchor="start">trinity-defender</text>
+<text x="498" y="667" font-size="17" font-weight="normal" font-style="normal" fill="#555" text-anchor="start">Alerts, hunting, endpoints</text>
+<text x="498" y="729" font-size="22" font-weight="bold" font-style="normal" fill="#1a1a1a" text-anchor="start">trinity-exchangeonline</text>
+<text x="498" y="755" font-size="17" font-weight="normal" font-style="normal" fill="#555" text-anchor="start">Mailboxes, DL/DDL, rooms</text>
+<text x="498" y="817" font-size="22" font-weight="bold" font-style="normal" fill="#1a1a1a" text-anchor="start">trinity-exchangeonlineshell</text>
+<text x="498" y="843" font-size="17" font-weight="normal" font-style="normal" fill="#555" text-anchor="start">PowerShell 7 + module</text>
+<text x="1125" y="553" font-size="22" font-weight="bold" font-style="normal" fill="#1a1a1a" text-anchor="start">Microsoft Graph + Azure</text>
+<text x="1125" y="579" font-size="17" font-weight="normal" font-style="normal" fill="#555" text-anchor="start">Users, groups, Intune, Teams, VMs</text>
+<text x="1125" y="641" font-size="22" font-weight="bold" font-style="normal" fill="#1a1a1a" text-anchor="start">Defender APIs</text>
+<text x="1125" y="667" font-size="17" font-weight="normal" font-style="normal" fill="#555" text-anchor="start">Graph Security, Endpoint, 365 Defender</text>
+<text x="1125" y="729" font-size="22" font-weight="bold" font-style="normal" fill="#1a1a1a" text-anchor="start">Exchange Online</text>
+<text x="1125" y="755" font-size="17" font-weight="normal" font-style="normal" fill="#555" text-anchor="start">Admin REST endpoint (cmdlets)</text>
+<text x="1125" y="817" font-size="22" font-weight="bold" font-style="normal" fill="#1a1a1a" text-anchor="start">Security &amp; Compliance</text>
+<text x="1125" y="843" font-size="17" font-weight="normal" font-style="normal" fill="#555" text-anchor="start">Purview labels, DLP, retention</text>
+<text x="1390" y="454" font-size="22" font-weight="bold" font-style="normal" fill="#1a1a1a" text-anchor="middle">Microsoft Entra ID</text>
+<text x="1390" y="481" font-size="16" font-weight="normal" font-style="normal" fill="#444" text-anchor="middle">checks your app (secret/certificate) or you, then issues a token</text>
+<text x="1018" y="445" font-size="16" font-weight="normal" font-style="italic" fill="#333" text-anchor="middle">sign in</text>
+<text x="510" y="998" font-size="28" font-weight="bold" font-style="normal" fill="#1a1a1a" text-anchor="middle">Your computer</text>
+<text x="1390" y="998" font-size="28" font-weight="bold" font-style="normal" fill="#1a1a1a" text-anchor="middle">Your Microsoft 365 / Azure tenant</text>
+<text x="900" y="1068" font-size="22" font-weight="normal" font-style="italic" fill="#333" text-anchor="middle">Trinity can only do what the app (or signed-in user) is allowed to do.</text>
+<ellipse cx="1155" cy="92" rx="17" ry="17" fill="#111"/>
+<text x="1155" y="99" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<ellipse cx="1155" cy="146" rx="31" ry="17" fill="#111"/>
+<text x="1155" y="153" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">2·7</text>
+<ellipse cx="1155" cy="200" rx="31" ry="17" fill="#111"/>
+<text x="1155" y="207" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">3·6</text>
+<ellipse cx="1155" cy="254" rx="31" ry="17" fill="#111"/>
+<text x="1155" y="261" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">4·5</text>
+<ellipse cx="1155" cy="308" rx="17" ry="17" fill="#111"/>
+<text x="1155" y="315" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">8</text>
+<ellipse cx="175" cy="427" rx="17" ry="17" fill="#111"/>
+<text x="175" y="434" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<ellipse cx="250" cy="427" rx="17" ry="17" fill="#111"/>
+<text x="250" y="434" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<ellipse cx="316" cy="442" rx="17" ry="17" fill="#111"/>
+<text x="316" y="449" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">7</text>
+<ellipse cx="376" cy="438" rx="17" ry="17" fill="#111"/>
+<text x="376" y="445" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">8</text>
+<ellipse cx="384" cy="640" rx="17" ry="17" fill="#111"/>
+<text x="384" y="647" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<ellipse cx="384" cy="700" rx="17" ry="17" fill="#111"/>
+<text x="384" y="707" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">6</text>
+<ellipse cx="1007" cy="544" rx="17" ry="17" fill="#111"/>
+<text x="1007" y="551" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<ellipse cx="1007" cy="574" rx="17" ry="17" fill="#111"/>
+<text x="1007" y="581" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiN2U5YWJiZi1jNmQ5LTQwYjktYTA4Ni01NzM3ZGU4ZTdlNzYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEOkJKtXuqJg10ynJqwWVYsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0M2MwZjgzMC04YTdlLTQxMjQtODA2MC1hOTc1NmM0YWUyMWJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNodkE+Q5DyjDqRkfPd0lWUVwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggMrWjmU8fMRwc62JydXwazT6xYtjFJv67YaDx1yAavQqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaM3K8D0Xuxoegx9gLa5/KGsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOk2TFYs8AbqlpnXW7XpIc0scPb5Iv0EfU/QJ1eU+q79ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTjwZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmI3ZTlhYmJmLWM2ZDktNDBiOS1hMDg2LTU3MzdkZThlN2U3Ni9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjI4NjI3ZGYyLTJmMDAtNGI2YS05NDY0LWY3NTAyNGViZTlhZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAytaOZTx8xHBzrYnJ1fBrNPrFi2MUm/rthoPHXIBq9CqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggWamzqTKTmruD7EcEoNNrJUbljNHLb7flt4iONGYpCWuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggmgWhmz2Mw92MTqJjeb9f5jKSQSFbtaiI1WuAzyViZzZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPCphlyp/43IdR91fArt2Po2tyRPiDM4TkV32jveFrWnpR+KzJbh723ktD7Z6ZCEMp0I5yV54YWuIudqLQPsVlg=</c2pa:manifest></metadata></svg>
