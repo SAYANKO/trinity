@@ -1,5 +1,5 @@
 // Shared constants for the Trinity-Defender MCP Server
-export const TrinityClientId = "a9bac4c3-af0d-4292-9453-9da89e390140";
+export const TrinityClientId = "449ae3be-1c64-4e0f-b862-385a95e461b9";
 export const TrinityDefaultTenantId = "common";
 export const TrinityDefaultRedirectUri = "http://localhost:3000";
 
