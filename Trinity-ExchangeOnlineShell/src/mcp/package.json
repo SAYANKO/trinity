@@ -1,11 +1,14 @@
 {
-  "name": "trinity-exchangeonlineshell",
+  "name": "@sayanko/trinity-exchangeonlineshell",
   "version": "1.0.0",
   "description": "Trinity-ExchangeOnlineShell is a Model Context Protocol (MCP) server that runs Exchange Online and Security & Compliance cmdlets through the locally installed ExchangeOnlineManagement PowerShell module.",
   "license": "MIT",
   "author": "SAYANKO",
   "homepage": "https://github.com/SAYANKO/trinity",
   "bugs": "https://github.com/SAYANKO/trinity/issues",
+  "publishConfig": {
+    "access": "public"
+  },
   "main": "build/main.js",
   "type": "module",
   "keywords": [

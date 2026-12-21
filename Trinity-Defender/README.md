@@ -2,8 +2,8 @@
 
 > *"Agent Smith detected."* 🕶️ Hunt threats, triage alerts and inspect devices across **Microsoft Defender** in plain language.
 
-[![npm version](https://img.shields.io/npm/v/trinity-defender?logo=npm&color=cb3837)](https://www.npmjs.com/package/trinity-defender)
-[![downloads/month](https://img.shields.io/npm/dm/trinity-defender?label=downloads%2Fmonth&color=blue)](https://www.npmjs.com/package/trinity-defender)
+[![npm version](https://img.shields.io/npm/v/@sayanko/trinity-defender?logo=npm&color=cb3837)](https://www.npmjs.com/package/@sayanko/trinity-defender)
+[![downloads/month](https://img.shields.io/npm/dm/@sayanko/trinity-defender?label=downloads%2Fmonth&color=blue)](https://www.npmjs.com/package/@sayanko/trinity-defender)
 [![GitHub stars](https://img.shields.io/github/stars/SAYANKO/trinity?style=flat&logo=github)](https://github.com/SAYANKO/trinity/stargazers)
 [![license](https://img.shields.io/github/license/SAYANKO/trinity?color=green)](https://github.com/SAYANKO/trinity/blob/main/LICENSE)
 
@@ -52,7 +52,7 @@ One tool reaches **three** Defender APIs, chosen with `apiType`. 🎛️
     "Trinity-Defender": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "trinity-defender@latest"],
+      "args": ["-y", "@sayanko/trinity-defender@latest"],
       "env": {
         "TENANT_ID": "<tenant-id>",
         "CLIENT_ID": "<app-client-id>",

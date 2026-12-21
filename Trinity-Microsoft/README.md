@@ -2,8 +2,8 @@
 
 > *"Welcome to the real world."* 🕶️ Talk to **Microsoft Graph (Entra / M365)** and **Azure** in plain language from any MCP client.
 
-[![npm version](https://img.shields.io/npm/v/trinity-microsoft?logo=npm&color=cb3837)](https://www.npmjs.com/package/trinity-microsoft)
-[![downloads/month](https://img.shields.io/npm/dm/trinity-microsoft?label=downloads%2Fmonth&color=blue)](https://www.npmjs.com/package/trinity-microsoft)
+[![npm version](https://img.shields.io/npm/v/@sayanko/trinity-microsoft?logo=npm&color=cb3837)](https://www.npmjs.com/package/@sayanko/trinity-microsoft)
+[![downloads/month](https://img.shields.io/npm/dm/@sayanko/trinity-microsoft?label=downloads%2Fmonth&color=blue)](https://www.npmjs.com/package/@sayanko/trinity-microsoft)
 [![GitHub stars](https://img.shields.io/github/stars/SAYANKO/trinity?style=flat&logo=github)](https://github.com/SAYANKO/trinity/stargazers)
 [![license](https://img.shields.io/github/license/SAYANKO/trinity?color=green)](https://github.com/SAYANKO/trinity/blob/main/LICENSE)
 
@@ -53,7 +53,7 @@ No manual install needed. `npx` downloads it on first run. 🎁
     "Trinity-Microsoft": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "trinity-microsoft@latest"],
+      "args": ["-y", "@sayanko/trinity-microsoft@latest"],
       "env": {
         "TENANT_ID": "<tenant-id>",
         "CLIENT_ID": "<app-client-id>",
@@ -71,7 +71,7 @@ No manual install needed. `npx` downloads it on first run. 🎁
   "mcpServers": {
     "Trinity-Microsoft": {
       "command": "npx",
-      "args": ["-y", "trinity-microsoft@latest"],
+      "args": ["-y", "@sayanko/trinity-microsoft@latest"],
       "env": {
         "TENANT_ID": "<tenant-id>",
         "CLIENT_ID": "<app-client-id>",

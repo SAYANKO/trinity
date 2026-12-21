@@ -2,8 +2,8 @@
 
 > *"Mr. Anderson, you have mail."* 🕶️ Run **Exchange Online administration** from a chat, without installing PowerShell.
 
-[![npm version](https://img.shields.io/npm/v/trinity-exchangeonline?logo=npm&color=cb3837)](https://www.npmjs.com/package/trinity-exchangeonline)
-[![downloads/month](https://img.shields.io/npm/dm/trinity-exchangeonline?label=downloads%2Fmonth&color=blue)](https://www.npmjs.com/package/trinity-exchangeonline)
+[![npm version](https://img.shields.io/npm/v/@sayanko/trinity-exchangeonline?logo=npm&color=cb3837)](https://www.npmjs.com/package/@sayanko/trinity-exchangeonline)
+[![downloads/month](https://img.shields.io/npm/dm/@sayanko/trinity-exchangeonline?label=downloads%2Fmonth&color=blue)](https://www.npmjs.com/package/@sayanko/trinity-exchangeonline)
 [![GitHub stars](https://img.shields.io/github/stars/SAYANKO/trinity?style=flat&logo=github)](https://github.com/SAYANKO/trinity/stargazers)
 [![license](https://img.shields.io/github/license/SAYANKO/trinity?color=green)](https://github.com/SAYANKO/trinity/blob/main/LICENSE)
 
@@ -60,7 +60,7 @@ It runs **Exchange Online cmdlets by name** through the same admin REST endpoint
     "Trinity-ExchangeOnline": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "trinity-exchangeonline@latest"],
+      "args": ["-y", "@sayanko/trinity-exchangeonline@latest"],
       "env": {
         "TENANT_ID": "<tenant-id>",
         "CLIENT_ID": "<app-client-id>",

@@ -7,10 +7,10 @@
 
 | 📦 Package | 🎯 What it does | 🔑 Main API | 📖 Details |
 |---|---|---|---|
-| 🟦 **trinity-microsoft** | Microsoft Graph and Azure management | `graph.microsoft.com`, Azure Resource Manager | [![npm](https://img.shields.io/npm/v/trinity-microsoft?logo=npm&color=cb3837)](https://www.npmjs.com/package/trinity-microsoft) |
-| 🛡️ **trinity-defender** | Defender alerts, incidents, advanced hunting, endpoints | Graph Security, Defender for Endpoint, Microsoft 365 Defender | [![npm](https://img.shields.io/npm/v/trinity-defender?logo=npm&color=cb3837)](https://www.npmjs.com/package/trinity-defender) |
-| 📬 **trinity-exchangeonline** | Any Exchange Online cmdlet: mailboxes, shared mailboxes, DL/DDL, M365 groups, contacts, rooms, equipment, bulk creation | Exchange admin REST endpoint | [![npm](https://img.shields.io/npm/v/trinity-exchangeonline?logo=npm&color=cb3837)](https://www.npmjs.com/package/trinity-exchangeonline) |
-| 🐚 **trinity-exchangeonlineshell** | The real ExchangeOnlineManagement PowerShell module, including **Purview sensitivity labels**, DLP and retention | Local PowerShell 7 session | [![npm](https://img.shields.io/npm/v/trinity-exchangeonlineshell?logo=npm&color=cb3837)](https://www.npmjs.com/package/trinity-exchangeonlineshell) |
+| 🟦 **trinity-microsoft** | Microsoft Graph and Azure management | `graph.microsoft.com`, Azure Resource Manager | [![npm](https://img.shields.io/npm/v/@sayanko/trinity-microsoft?logo=npm&color=cb3837)](https://www.npmjs.com/package/@sayanko/trinity-microsoft) |
+| 🛡️ **trinity-defender** | Defender alerts, incidents, advanced hunting, endpoints | Graph Security, Defender for Endpoint, Microsoft 365 Defender | [![npm](https://img.shields.io/npm/v/@sayanko/trinity-defender?logo=npm&color=cb3837)](https://www.npmjs.com/package/@sayanko/trinity-defender) |
+| 📬 **trinity-exchangeonline** | Any Exchange Online cmdlet: mailboxes, shared mailboxes, DL/DDL, M365 groups, contacts, rooms, equipment, bulk creation | Exchange admin REST endpoint | [![npm](https://img.shields.io/npm/v/@sayanko/trinity-exchangeonline?logo=npm&color=cb3837)](https://www.npmjs.com/package/@sayanko/trinity-exchangeonline) |
+| 🐚 **trinity-exchangeonlineshell** | The real ExchangeOnlineManagement PowerShell module, including **Purview sensitivity labels**, DLP and retention | Local PowerShell 7 session | [![npm](https://img.shields.io/npm/v/@sayanko/trinity-exchangeonlineshell?logo=npm&color=cb3837)](https://www.npmjs.com/package/@sayanko/trinity-exchangeonlineshell) |
 
 > ⚠️ **Access is limited only by the permissions you grant the signed-in user or app.** There is no read-only mode. Grant the narrowest roles you can. 🔒
 
@@ -68,7 +68,7 @@ Command Palette ➡️ **MCP: Open User Configuration**, then paste:
     "Trinity-Microsoft": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "trinity-microsoft@latest"],
+      "args": ["-y", "@sayanko/trinity-microsoft@latest"],
       "env": {
         "TENANT_ID": "<tenant-id>",
         "CLIENT_ID": "<app-client-id>",
@@ -78,7 +78,7 @@ Command Palette ➡️ **MCP: Open User Configuration**, then paste:
     "Trinity-Defender": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "trinity-defender@latest"],
+      "args": ["-y", "@sayanko/trinity-defender@latest"],
       "env": {
         "TENANT_ID": "<tenant-id>",
         "CLIENT_ID": "<app-client-id>",
@@ -88,7 +88,7 @@ Command Palette ➡️ **MCP: Open User Configuration**, then paste:
     "Trinity-ExchangeOnline": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "trinity-exchangeonline@latest"],
+      "args": ["-y", "@sayanko/trinity-exchangeonline@latest"],
       "env": {
         "TENANT_ID": "<tenant-id>",
         "CLIENT_ID": "<app-client-id>",
@@ -99,7 +99,7 @@ Command Palette ➡️ **MCP: Open User Configuration**, then paste:
     "Trinity-ExchangeOnlineShell": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "trinity-exchangeonlineshell@latest"],
+      "args": ["-y", "@sayanko/trinity-exchangeonlineshell@latest"],
       "env": {
         "TENANT_ID": "<tenant-id>",
         "CLIENT_ID": "<app-client-id>",

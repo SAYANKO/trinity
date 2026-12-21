@@ -1,11 +1,14 @@
 {
-  "name": "trinity-defender",
-  "version": "1.0.0",
+  "name": "@sayanko/trinity-defender",
+  "version": "1.0.1",
   "description": "Trinity-Defender is a Model Context Protocol (MCP) server for Microsoft Defender (Graph Security, Defender for Endpoint, Microsoft 365 Defender).",
   "license": "MIT",
   "author": "SAYANKO",
   "homepage": "https://github.com/SAYANKO/trinity",
   "bugs": "https://github.com/SAYANKO/trinity/issues",
+  "publishConfig": {
+    "access": "public"
+  },
   "main": "build/main.js",
   "type": "module",
   "keywords": [

@@ -1,11 +1,14 @@
 {
-  "name": "trinity-exchangeonline",
-  "version": "1.0.1",
+  "name": "@sayanko/trinity-exchangeonline",
+  "version": "1.0.2",
   "description": "Trinity-ExchangeOnline is a Model Context Protocol (MCP) server for Exchange Online administration (ExchangeOnlineManagement cmdlets through the Exchange admin REST endpoint).",
   "license": "MIT",
   "author": "SAYANKO",
   "homepage": "https://github.com/SAYANKO/trinity",
   "bugs": "https://github.com/SAYANKO/trinity/issues",
+  "publishConfig": {
+    "access": "public"
+  },
   "main": "build/main.js",
   "type": "module",
   "keywords": [
@@ -36,16 +39,17 @@
     "build",
     "!build/*.log"
   ],
+  "engines": {
+    "node": ">=20.11"
+  },
   "dependencies": {
     "@azure/identity": "^4.3.0",
     "@modelcontextprotocol/sdk": "^1.7.0",
     "@types/jsonwebtoken": "^9.0.10",
-    "isomorphic-fetch": "^3.0.0",
     "jsonwebtoken": "^9.0.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/isomorphic-fetch": "^0.0.39",
     "@types/node": "^22.13.17",
     "typescript": "^5.8.2"
   },
