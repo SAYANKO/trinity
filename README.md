@@ -19,7 +19,8 @@
 | 🛡️ **trinity-defender** | Defender alerts, incidents, advanced hunting, endpoints | Graph Security, Defender for Endpoint, Microsoft 365 Defender | [![npm](https://img.shields.io/npm/v/@sayanko/trinity-defender?logo=npm&color=cb3837)](https://www.npmjs.com/package/@sayanko/trinity-defender) |
 | 📬 **trinity-exchangeonline** | Any Exchange Online cmdlet: mailboxes, shared mailboxes, DL/DDL, M365 groups, contacts, rooms, equipment, bulk creation | Exchange admin REST endpoint | [![npm](https://img.shields.io/npm/v/@sayanko/trinity-exchangeonline?logo=npm&color=cb3837)](https://www.npmjs.com/package/@sayanko/trinity-exchangeonline) |
 | 🐚 **trinity-exchangeonlineshell** | The real ExchangeOnlineManagement PowerShell module, including **Purview sensitivity labels**, DLP and retention | Local PowerShell 7 session | [![npm](https://img.shields.io/npm/v/@sayanko/trinity-exchangeonlineshell?logo=npm&color=cb3837)](https://www.npmjs.com/package/@sayanko/trinity-exchangeonlineshell) |
-| 🗂️ **trinity-sharepointonline** | SharePoint administration and governance, with approval before changes and an audit trail | Graph, SharePoint REST, PnP PowerShell, SPO Management Shell | [![npm](https://img.shields.io/npm/v/@sayanko/trinity-sharepointonline?logo=npm&color=cb3837)](https://www.npmjs.com/package/@sayanko/trinity-sharepointonline) |
+| 🗂️ **trinity-sharepointonline** | SharePoint administration and governance, with approval before changes and an audit trail | Graph, SharePoint REST, PnP PowerShell, SPO Management Shell | ![coming soon](https://img.shields.io/badge/coming-soon-38bdf8) |
+
 
 > ⚠️ **Access is limited only by the permissions you grant the signed-in user or app.** There is no read-only mode (🗂️ SharePoint asks for your approval before changes). Grant the narrowest roles you can. 🔒
 
