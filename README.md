@@ -5,11 +5,12 @@
 [![GitHub stars](https://img.shields.io/github/stars/SAYANKO/trinity?style=flat&logo=github)](https://github.com/SAYANKO/trinity/stargazers)
 [![license](https://img.shields.io/github/license/SAYANKO/trinity?color=green)](https://github.com/SAYANKO/trinity/blob/main/LICENSE)
 
-<!-- <p align="center">
-  <img src="docs/trinity-how-it-works.svg" alt="How Trinity works: the AI calls a Trinity MCP server on your computer, which signs in with #Microsoft Entra ID and calls Microsoft Graph, Azure, Defender, Exchange Online and Security &amp; Compliance" width="900">
-</p> -->
 <p align="center">
-  <img src="https://github.com/SAYANKO/trinity/blob/main/docs/trinity-how-it-works.png?raw=true" alt="How Trinity works: the AI calls a Trinity MCP server on your computer, which signs in with Microsoft Entra ID and calls Microsoft Graph, Azure, Defender, Exchange Online and Security &amp; Compliance" width="900">
+  <img src="docs/sharepoint-coming-soon.svg" alt="Trinity-SharePointOnline, coming soon" width="900">
+</p>
+
+<p align="center">
+  <img src="docs/trinity-how-it-works.svg" alt="How Trinity works: VS Code or Claude calls a Trinity MCP server on your computer, which signs in with Microsoft Entra ID and calls Microsoft Graph, Azure, Defender, Exchange Online, Security &amp; Compliance and SharePoint Online" width="900">
 </p>
 
 | 📦 Package | 🎯 What it does | 🔑 Main API | 📖 Details |
@@ -18,8 +19,9 @@
 | 🛡️ **trinity-defender** | Defender alerts, incidents, advanced hunting, endpoints | Graph Security, Defender for Endpoint, Microsoft 365 Defender | [![npm](https://img.shields.io/npm/v/@sayanko/trinity-defender?logo=npm&color=cb3837)](https://www.npmjs.com/package/@sayanko/trinity-defender) |
 | 📬 **trinity-exchangeonline** | Any Exchange Online cmdlet: mailboxes, shared mailboxes, DL/DDL, M365 groups, contacts, rooms, equipment, bulk creation | Exchange admin REST endpoint | [![npm](https://img.shields.io/npm/v/@sayanko/trinity-exchangeonline?logo=npm&color=cb3837)](https://www.npmjs.com/package/@sayanko/trinity-exchangeonline) |
 | 🐚 **trinity-exchangeonlineshell** | The real ExchangeOnlineManagement PowerShell module, including **Purview sensitivity labels**, DLP and retention | Local PowerShell 7 session | [![npm](https://img.shields.io/npm/v/@sayanko/trinity-exchangeonlineshell?logo=npm&color=cb3837)](https://www.npmjs.com/package/@sayanko/trinity-exchangeonlineshell) |
+| 🗂️ **trinity-sharepointonline** | SharePoint administration and governance, with approval before changes and an audit trail | Graph, SharePoint REST, PnP PowerShell, SPO Management Shell | [![npm](https://img.shields.io/npm/v/@sayanko/trinity-sharepointonline?logo=npm&color=cb3837)](https://www.npmjs.com/package/@sayanko/trinity-sharepointonline) |
 
-> ⚠️ **Access is limited only by the permissions you grant the signed-in user or app.** There is no read-only mode. Grant the narrowest roles you can. 🔒
+> ⚠️ **Access is limited only by the permissions you grant the signed-in user or app.** There is no read-only mode (🗂️ SharePoint asks for your approval before changes). Grant the narrowest roles you can. 🔒
 
 ### 🧭 Which one should I use?
 
@@ -29,6 +31,7 @@
 | Triage alerts, run hunting queries, inspect devices | 🛡️ trinity-defender |
 | Create mailboxes, shared mailboxes, DLs, DDLs, rooms, contacts | 📬 trinity-exchangeonline |
 | Work with sensitivity labels, DLP, retention, or any cmdlet the REST endpoint can't run | 🐚 trinity-exchangeonlineshell |
+| Audit and manage SharePoint sites, permissions and sharing | 🗂️ trinity-sharepointonline |
 
 🤝 Start with 📬 **trinity-exchangeonline** for Exchange work (faster, no PowerShell). Switch to 🐚 **trinity-exchangeonlineshell** when it can't handle a cmdlet.
 
@@ -40,6 +43,7 @@
 - 🧰 An MCP client: **VS Code** (Copilot Agent mode) or **Claude Desktop**
 - 🏢 A Microsoft Entra **app registration** (or an admin account for interactive sign-in)
 - 🐚 **Only for trinity-exchangeonlineshell:** PowerShell 7 and the ExchangeOnlineManagement module
+- 🗂️ **Only for trinity-sharepointonline:** PowerShell 7.4+ and PnP.PowerShell (Windows also: SharePoint Online Management Shell, for `spo_shell`)
 
 Install Node on a Mac:
 
@@ -59,6 +63,7 @@ For the 🐚 shell server:
 ```bash
 brew install powershell
 pwsh -Command "Install-Module ExchangeOnlineManagement -Scope CurrentUser"
+pwsh -Command "Install-Module PnP.PowerShell -Scope CurrentUser"   # 🗂️ SharePoint
 ```
 
 ---
@@ -113,6 +118,19 @@ Command Palette ➡️ **MCP: Open User Configuration**, then paste:
         "EXO_ORGANIZATION": "contoso.onmicrosoft.com",
         "CERTIFICATE_PATH": "/Users/<you>/certs/trinity-exo.pem",
         "USE_CERTIFICATE": "true"
+      }
+    },
+    "Trinity-SharePointOnline": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@sayanko/trinity-sharepointonline@latest"],
+      "env": {
+        "TENANT_ID": "<tenant-id>",
+        "CLIENT_ID": "<app-client-id>",
+        "SPO_TENANT_NAME": "contoso",
+        "CERT_PEM_PATH": "/Users/<you>/certs/app.pem",
+        "CERT_PFX_PATH": "/Users/<you>/certs/app.pfx",
+        "CERT_PFX_PASSWORD": "<pfx-password>"
       }
     }
   }
@@ -181,7 +199,22 @@ cat key.pem cert.pem > trinity-exo.pem
 
 > 🔬 App-only sign-in for Security & Compliance (🐚 `compliance` service) depends on your module version and roles. If it fails, try interactive sign-in as a Compliance or Security administrator first.
 
+### 🗂️ SharePoint Online (certificate)
+
+```bash
+openssl req -x509 -newkey rsa:2048 -sha256 -days 365 -nodes -subj "/CN=Trinity-SharePointOnline" -keyout key.pem -out cert.cer
+cat key.pem cert.cer > app.pem
+openssl pkcs12 -export -inkey key.pem -in cert.cer -out app.pfx
+rm key.pem
+```
+
+1. ⬆️ Upload **`cert.cer`** in **Certificates & secrets**
+2. ➕ Add `Sites.FullControl.All` as an application permission for both **SharePoint** and **Microsoft Graph** ➡️ **Grant admin consent**
+3. 📍 Point `CERT_PEM_PATH` at `app.pem` and `CERT_PFX_PATH` at `app.pfx`
+
 ### 🙋 Interactive sign-in (no app secret)
+
+Not available for 🗂️ SharePoint, which uses a certificate only.
 
 Add `"USE_INTERACTIVE": "true"` to `env` and remove the secret or certificate settings. You sign in as yourself, so you are limited to your own roles. 👤 For the 🐚 shell server, also set `EXO_USER_PRINCIPAL_NAME`.
 
@@ -195,6 +228,7 @@ Ask your assistant:
 - 💬 *"List the 10 most recent high-severity alerts."*
 - 💬 *"Run Get-AcceptedDomain with Trinity-ExchangeOnline."*
 - 💬 *"Run get-shell-status on Trinity-ExchangeOnlineShell."*
+- 💬 *"Run spo_capabilities on Trinity-SharePointOnline."*
 
 You should see your roles or scopes in `tokenStatus.scopes` ✅
 
@@ -224,13 +258,19 @@ You should see your roles or scopes in `tokenStatus.scopes` ✅
 - 💬 *"Show the settings of the label 'Trusted people'."*
 - 💬 *"Create a label named SMD using the settings of 'Trusted people'."*
 
+🗂️ **SharePoint**
+
+- 💬 *"Which sites have had no changes in 180 days?"*
+- 💬 *"Which sites allow external sharing?"*
+- 💬 *"Audit permissions on the Finance site."*
+
 ---
 
 ## ⚙️ 6. Environment variables
 
 | Variable | Used by | Purpose |
 |---|---|---|
-| `TENANT_ID` | 🟦🛡️📬 | Directory (tenant) ID |
+| `TENANT_ID` | 🟦🛡️📬🗂️ | Directory (tenant) ID |
 | `CLIENT_ID` | all | App registration (client) ID, must be a GUID |
 | `CLIENT_SECRET` | 🟦🛡️ (📬 prefers a certificate) | Client secret |
 | `CERTIFICATE_PATH` | all | Path to the `.pem` with certificate and private key (🐚 also accepts a `.pfx`) |
@@ -249,6 +289,12 @@ You should see your roles or scopes in `tokenStatus.scopes` ✅
 | `EXO_ENVIRONMENT` | 🐚 | Sovereign cloud name (untested) |
 | `PWSH_PATH` | 🐚 | Path to `pwsh` if it isn't on the PATH |
 | `EXOSHELL_TIMEOUT_SECONDS` | 🐚 | Per-cmdlet timeout (default 120) |
+| `SPO_TENANT_NAME` | 🗂️ | `contoso` for `contoso.sharepoint.com` |
+| `CERT_PEM_PATH` | 🗂️ | Certificate and key for Graph and REST |
+| `CERT_PFX_PATH`, `CERT_PFX_PASSWORD` | 🗂️ | Certificate for PowerShell |
+| `CERT_THUMBPRINT` | 🗂️ | Windows alternative to the PFX for PowerShell |
+| `AUDIT_USER`, `AUDIT_DIR` | 🗂️ | Name in audit records, audit folder |
+| `CONSENT_MODE` | 🗂️ | `dialog` to always use the OS dialog |
 
 ---
 
@@ -271,12 +317,15 @@ You should see your roles or scopes in `tokenStatus.scopes` ✅
 | Server exits at startup (🐚) | Read the first line of the error. It names the bad value |
 | Browser opens unexpectedly | The credentials weren't found, so the server fell back to interactive sign-in. Check variable names, or set `USE_CERTIFICATE=true` |
 | Tools don't appear in VS Code | Use **Agent** mode and enable the tools |
+| "Please switch to a Windows device" (🗂️) | The SPO Management Shell is Windows only. Use a PnP cmdlet if one does the job |
 
 📜 **Log file:** `mcp-server.log` is created next to the compiled files the first time a server starts. Find it with:
 
 ```bash
 find ~/.npm/_npx -name mcp-server.log
 ```
+
+🗂️ SharePoint writes its audit trail to `~/.trinity-spo/audit` instead.
 
 It records the queries and cmdlets that were run, so treat it as sensitive and never commit it. 🕵️
 
@@ -298,6 +347,8 @@ Then use this in your MCP config:
 "args": ["/full/path/to/<package-folder>/build/main.js"]
 ```
 
+🗂️ For SharePoint, the entry file is `build/index.js`.
+
 ---
 
 ## 🔐 9. Security notes
@@ -307,6 +358,7 @@ Then use this in your MCP config:
 - 👥 Prefer interactive sign-in or per-person credentials over a shared app
 - 🧾 Every call is written to the audit log. Passwords and tokens are redacted for the Exchange servers.
 - 🧱 🐚 The shell server only runs cmdlets of the connected Exchange or Compliance session, not general PowerShell
+- ✋ 🗂️ SharePoint changes need your approval, and every request is audited
 
 ---
 

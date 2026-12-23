@@ -28,3 +28,13 @@ claude_desktop_config.json
 # OS and editor files
 .DS_Store
 Thumbs.db
+
+# Docs Files
+docs/trinity-how-it-works_v1.png
+docs/trinity-how-it-works_v1.svg
+docs/trinity-how-it-works.png
+
+# =====================================
+# 🚀 Upcoming Builds
+# =====================================
+trinity-sharepointonline/
