@@ -363,8 +363,5 @@ Then use this in your MCP config:
 
 ---
 
-## 📄 License and credits
-
-Released under the MIT License. 🧡 Built on the structure of [Lokka](https://github.com/merill/lokka) by Merill Fernando. See `LICENSE` for the full notice.
 
 *"I know kung fu."* 🥋
