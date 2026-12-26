@@ -1,78 +1,102 @@
-Personal Use & Paid Commercial License (PUPCL) 1.0
+PROPRIETARY COMMERCIAL LICENSE
+Version 1.0
 
 Copyright (c) 2026 SAYANKO
 
 All Rights Reserved.
 
-1. Permission for Non-Commercial Use
+1. Ownership and Intellectual Property
 
-Permission is hereby granted, free of charge, to any individual to:
+This software platform, including its original source code, architecture, modules, services, integrations, documentation, and independently developed components, is the intellectual property of [SAYANKO], except for third-party materials identified under their respective licenses.
 
-View and study the source code.
-Download and run the software.
-Use the software for personal purposes.
-Modify the source code for personal and non-commercial purposes.
-Share the original source code, provided this license and copyright notice remain included.
-2. Commercial Use Restrictions
+This license does not transfer ownership of any intellectual property.
 
-Commercial use of this software is strictly prohibited without prior written permission and a valid commercial license from the copyright holder.
+2. Permitted Non-Commercial Use
+
+Subject to the terms of this license, individuals are permitted to:
+
+View and inspect the publicly available source code.
+Study the architecture and functionality.
+Download the software for personal and educational purposes.
+Run the software for personal, non-commercial purposes.
+Modify independently licensed proprietary components for personal, non-commercial purposes, subject to this license.
+3. Commercial Use Restrictions
+
+Commercial use of proprietary components of this software requires prior written authorization and a valid commercial license from the copyright holder.
 
 Commercial use includes, but is not limited to:
 
-Using the software in a commercial business or organization.
-Selling the software or modified versions of it.
-Incorporating the software into products or services offered commercially.
-Providing paid services using the software.
-Using the software to generate revenue or obtain a commercial advantage.
+Deploying proprietary components within a commercial business.
+Providing paid services using proprietary components.
+Incorporating proprietary components into commercial products.
+Selling, licensing, sublicensing, or distributing proprietary components commercially.
+Using proprietary components to provide services to customers for commercial advantage.
+Offering proprietary components as part of a managed service or commercial SaaS platform.
 
-A commercial license may be purchased separately from the copyright holder.
+Commercial licensing terms, fees, and permitted usage will be established separately by the copyright holder.
 
-3. Redistribution
+4. Third-Party Software and Open-Source Components
 
-You may redistribute the original software for non-commercial purposes, provided that:
+This platform may contain, incorporate, modify, or derive from third-party software distributed under open-source licenses.
 
-This license is included.
-The original copyright notice is preserved.
-You do not claim ownership of the original software.
-You do not remove or alter existing copyright notices.
-4. Modifications
+Such components remain subject to their respective original licenses.
 
-You may modify the software for personal and non-commercial use.
+In particular:
 
-Modified versions remain subject to this license.
+MIT-licensed components retain their original copyright notices and license terms.
+Third-party license permissions are not revoked or restricted by this license.
+Applicable third-party attribution and license notices must be preserved.
+This license does not claim ownership of third-party intellectual property.
 
-You may not commercially distribute, sell, sublicense, or monetize modified versions without written commercial authorization.
+Where the terms of a third-party license conflict with this license, the applicable third-party license governs the relevant third-party component.
 
-5. Prohibited Activities
+5. Restrictions on Proprietary Components
 
-Without written permission, you may not:
+Except where expressly permitted by this license or applicable third-party licenses, users may not:
 
-Sell or commercially license this software.
-Remove copyright or ownership notices.
-Claim the original software as your own.
-Use the software commercially without a valid commercial license.
-6. Ownership
+Commercially exploit proprietary components without authorization.
+Sell or sublicense proprietary components.
+Redistribute proprietary components commercially.
+Remove or alter proprietary copyright and ownership notices.
+Claim ownership of the copyright holder's original work.
+Use proprietary components in commercial products or services without an appropriate commercial license.
+6. Independent Contributions and Modifications
 
-The original software, including its source code, design, and associated documentation, remains the intellectual property of the copyright holder.
+Original modifications, enhancements, integrations, services, and additional functionality developed by the copyright holder remain subject to this license, to the extent the copyright holder owns the relevant intellectual property rights.
 
-This license does not transfer ownership or intellectual property rights.
+Third-party contributions remain subject to their applicable ownership and licensing arrangements.
 
-7. Disclaimer of Warranty
+7. No Trademark Rights
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+This license does not grant permission to use the copyright holder's trademarks, trade names, logos, or branding without prior written authorization.
 
-THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE, TO THE EXTENT PERMITTED BY APPLICABLE LAW.
+8. Disclaimer of Warranty
 
-8. Termination
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
 
-Any violation of this license automatically terminates the permissions granted under it, subject to applicable law.
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
 
-9. Commercial Licensing
+9. Termination
 
-For commercial licensing, permissions, and pricing, contact:  SAYANKO
+Permissions granted under this license terminate upon material violation of its terms, subject to applicable law and any mandatory notice or cure requirements.
+
+Termination does not revoke rights granted under applicable third-party open-source licenses.
+
+10. Commercial Licensing and Contact
+
+Organizations and individuals interested in commercial use of proprietary components may request a commercial license.
+
+Commercial licensing may include:
+
+Enterprise deployment rights.
+Commercial redistribution rights.
+SaaS and managed service rights.
+OEM and integration rights.
+Additional support and maintenance arrangements.
+
+Contact: [SAYANKO]
 
 
-
-Copyright (c) 2026 SAYANKO
+Copyright (c) 2026 [SAYANKO]
 
 All Rights Reserved.
